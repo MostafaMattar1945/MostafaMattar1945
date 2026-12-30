@@ -1,18 +1,25 @@
 {
-  "total_ingested": 15,
+  "total_ingested": 16,
   "nifi_dropped": 3,
-  "bronze_queue": 0,
+  "bronze_queue": 1,
   "silver_cleaned": 12,
   "gold_served": 12,
   "dag_runs": 5,
   "last_event": {
     "user": "MostafaMattar1945",
-    "action": "run_dag",
-    "summary": "Airflow DAG #5 verified Gold tables (0 queued)",
-    "status": "OK",
-    "timestamp": "2026-12-30 14:03 UTC"
+    "action": "tick",
+    "summary": "Ingested BTCUSDT @ $96,399.67 -> Bronze queue",
+    "status": "QUEUED",
+    "timestamp": "2026-12-30 15:18 UTC"
   },
   "audit_log": [
+    {
+      "user": "MostafaMattar1945",
+      "action": "tick",
+      "summary": "Ingested BTCUSDT @ $96,399.67 -> Bronze queue",
+      "status": "QUEUED",
+      "timestamp": "2026-12-30 15:18 UTC"
+    },
     {
       "user": "MostafaMattar1945",
       "action": "run_dag",
@@ -61,16 +68,9 @@
       "summary": "Airflow DAG #3 promoted 4 Silver rows -> Gold OHLCV",
       "status": "OK",
       "timestamp": "2026-12-30 15:55 UTC"
-    },
-    {
-      "user": "MostafaMattar1945",
-      "action": "bad",
-      "summary": "NiFi quarantined malformed event (price: -42.00)",
-      "status": "DROPPED",
-      "timestamp": "2026-12-30 15:54 UTC"
     }
   ],
   "contributors": {
-    "MostafaMattar1945": 8
+    "MostafaMattar1945": 9
   }
 }

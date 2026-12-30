@@ -74,7 +74,7 @@
   <circle cx="125" cy="120" r="5" fill="#071226" stroke="#56CCFF" stroke-width="2" />
   <circle cx="85" cy="120" r="5" fill="#071226" stroke="#56CCFF" stroke-width="2" />
   <text x="105" y="168" text-anchor="middle" fill="#56CCFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">KAFKA INGEST</text>
-  <text x="105" y="196" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="800">15</text>
+  <text x="105" y="196" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="800">16</text>
   <text x="105" y="213" text-anchor="middle" fill="#7D98B6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">events pushed</text>
 
   <!-- 02 · NIFI FILTER SYMBOL (Quality Gate Funnel) -->
@@ -82,17 +82,17 @@
   <path d="M 270 89 H 314 L 298 111 V 131 L 286 125 V 111 Z" fill="#0B1B30" stroke="#56CCFF" stroke-width="2.2" stroke-linejoin="round" />
   <line x1="278" y1="96" x2="306" y2="96" stroke="#2596FF" stroke-width="1.6" />
   <text x="292" y="168" text-anchor="middle" fill="#56CCFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">NIFI FILTER</text>
-  <text x="292" y="196" text-anchor="middle" fill="#56CCFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="800">80.0%</text>
+  <text x="292" y="196" text-anchor="middle" fill="#56CCFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="800">81.2%</text>
   <text x="292" y="213" text-anchor="middle" fill="#7D98B6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">pass rate</text>
 
   <!-- 03 · BRONZE QUEUE SYMBOL (Data Lake Cylinder) -->
-  <ellipse cx="480" cy="84" rx="28" ry="10" fill="#2A1B0E" stroke="#CD7F32" stroke-width="2" />
-  <path d="M 452 84 V 132 A 28 10 0 0 0 508 132 V 84" fill="url(#bronzeFill)" stroke="#CD7F32" stroke-width="2" />
-  <path d="M 452 100 A 28 10 0 0 0 508 100" fill="none" stroke="#CD7F32" stroke-width="1.5" stroke-opacity="0.7" />
-  <path d="M 452 116 A 28 10 0 0 0 508 116" fill="none" stroke="#CD7F32" stroke-width="1.5" stroke-opacity="0.7" />
-  <ellipse cx="480" cy="84" rx="28" ry="10" fill="#3B2512" stroke="#CD7F32" stroke-width="2" />
+  <ellipse cx="480" cy="84" rx="28" ry="10" fill="#2A1B0E" stroke="#F0C46C" stroke-width="2" />
+  <path d="M 452 84 V 132 A 28 10 0 0 0 508 132 V 84" fill="url(#bronzeFill)" stroke="#F0C46C" stroke-width="2" />
+  <path d="M 452 100 A 28 10 0 0 0 508 100" fill="none" stroke="#F0C46C" stroke-width="1.5" stroke-opacity="0.7" />
+  <path d="M 452 116 A 28 10 0 0 0 508 116" fill="none" stroke="#F0C46C" stroke-width="1.5" stroke-opacity="0.7" />
+  <ellipse cx="480" cy="84" rx="28" ry="10" fill="#3B2512" stroke="#F0C46C" stroke-width="2" />
   <text x="480" y="168" text-anchor="middle" fill="#CD7F32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">BRONZE LAKE</text>
-  <text x="480" y="196" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="800">0</text>
+  <text x="480" y="196" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="800">1</text>
   <text x="480" y="213" text-anchor="middle" fill="#7D98B6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">in DAG queue</text>
 
   <!-- 04 · SILVER SPARK SYMBOL (Glowing 8-Point Starburst) -->
@@ -121,11 +121,11 @@
   <!-- NiFi Quarantine Shield Pill -->
   <rect x="350" y="223" width="318" height="30" rx="8" fill="#271012" stroke="#7A1116" stroke-width="1.4" />
   <path d="M 368 231 L 376 234 V 240 C 376 244 372.5 247 368 248.5 C 363.5 247 360 244 360 240 V 234 Z" fill="none" stroke="#FF6B6B" stroke-width="1.6" />
-  <text x="386" y="242" fill="#FF6B6B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">QUARANTINED: 3 bad row(s) (20.0%)</text>
+  <text x="386" y="242" fill="#FF6B6B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">QUARANTINED: 3 bad row(s) (18.8%)</text>
 
   <!-- Live Event Log Strip -->
   <rect x="28" y="274" width="904" height="44" rx="9" fill="#050D1E" stroke="#163A66" stroke-width="1.4" />
-  <rect x="40" y="286" width="76" height="20" rx="5" fill="#0B1B30" stroke="#56CCFF" stroke-width="1.2" />
-  <text x="78" y="300" text-anchor="middle" fill="#56CCFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">OK</text>
-  <text x="128" y="301" fill="#E6F4FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">@MostafaMattar1945: Airflow DAG #5 verified Gold tables (0 queued)</text>
+  <rect x="40" y="286" width="76" height="20" rx="5" fill="#0B1B30" stroke="#F0C46C" stroke-width="1.2" />
+  <text x="78" y="300" text-anchor="middle" fill="#F0C46C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">QUEUED</text>
+  <text x="128" y="301" fill="#E6F4FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">@MostafaMattar1945: Ingested BTCUSDT @ $96,399.67 -&gt; Bronze queue</text>
 </svg>
