@@ -86,7 +86,7 @@
 
   <!-- Live Event Log Strip -->
   <rect x="28" y="242" width="906" height="44" rx="9" fill="#050D1E" stroke="#163A66" stroke-width="1.4" />
-  <rect x="40" y="254" width="76" height="20" rx="5" fill="#0B1B30" stroke="#FF6B6B" stroke-width="1.2" />
-  <text x="78" y="268" text-anchor="middle" fill="#FF6B6B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">DROPPED</text>
-  <text x="128" y="269" fill="#E6F4FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">@MostafaMattar1945: NiFi quarantined bad event (price: null)</text>
+  <rect x="40" y="254" width="76" height="20" rx="5" fill="#0B1B30" stroke="#56CCFF" stroke-width="1.2" />
+  <text x="78" y="268" text-anchor="middle" fill="#56CCFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">SIGNED</text>
+  <text x="128" y="269" fill="#E6F4FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">@MostafaMattar1945: @MostafaMattar1945 signed the live pipeline audit log</text>
 </svg>

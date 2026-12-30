@@ -7,12 +7,19 @@
   "dag_runs": 4,
   "last_event": {
     "user": "MostafaMattar1945",
-    "action": "bad",
-    "summary": "NiFi quarantined bad event (price: null)",
-    "status": "DROPPED",
-    "timestamp": "2026-12-30 14:01 UTC"
+    "action": "ping",
+    "summary": "@MostafaMattar1945 signed the live pipeline audit log",
+    "status": "SIGNED",
+    "timestamp": "2026-12-30 14:02 UTC"
   },
   "audit_log": [
+    {
+      "user": "MostafaMattar1945",
+      "action": "ping",
+      "summary": "@MostafaMattar1945 signed the live pipeline audit log",
+      "status": "SIGNED",
+      "timestamp": "2026-12-30 14:02 UTC"
+    },
     {
       "user": "MostafaMattar1945",
       "action": "bad",
@@ -57,6 +64,6 @@
     }
   ],
   "contributors": {
-    "MostafaMattar1945": 6
+    "MostafaMattar1945": 7
   }
 }
