@@ -1,18 +1,25 @@
 {
   "total_ingested": 14,
   "nifi_dropped": 2,
-  "bronze_queue": 1,
-  "silver_cleaned": 11,
-  "gold_served": 11,
-  "dag_runs": 3,
+  "bronze_queue": 0,
+  "silver_cleaned": 12,
+  "gold_served": 12,
+  "dag_runs": 4,
   "last_event": {
     "user": "MostafaMattar1945",
     "action": "run_dag",
-    "summary": "Airflow DAG #3 promoted 4 Silver rows -> Gold OHLCV",
+    "summary": "Airflow DAG #4 promoted 1 row(s) -> Gold OHLCV",
     "status": "OK",
-    "timestamp": "2026-12-30 15:55 UTC"
+    "timestamp": "2026-12-30 13:59 UTC"
   },
   "audit_log": [
+    {
+      "user": "MostafaMattar1945",
+      "action": "run_dag",
+      "summary": "Airflow DAG #4 promoted 1 row(s) -> Gold OHLCV",
+      "status": "OK",
+      "timestamp": "2026-12-30 13:59 UTC"
+    },
     {
       "user": "MostafaMattar1945",
       "action": "tick",
@@ -36,6 +43,6 @@
     }
   ],
   "contributors": {
-    "MostafaMattar1945": 3
+    "MostafaMattar1945": 4
   }
 }

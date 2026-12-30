@@ -32,7 +32,7 @@
   <circle cx="30" cy="28" r="5" fill="#56CCFF" class="pulse" filter="url(#gBlue)" />
   <text x="44" y="32" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="0.8">LIVE MEDALLION PIPELINE SANDBOX</text>
   <rect x="742" y="15" width="196" height="26" rx="6" fill="#071226" stroke="#163A66" stroke-width="1.2" />
-  <text x="840" y="32" text-anchor="middle" fill="#56CCFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">AIRFLOW DAG RUNS: 3</text>
+  <text x="840" y="32" text-anchor="middle" fill="#56CCFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">AIRFLOW DAG RUNS: 4</text>
 
   <!-- Animated Main Flow Track -->
   <line x1="115" y1="128" x2="845" y2="128" stroke="url(#track)" stroke-width="3" class="stream" />
@@ -63,21 +63,21 @@
   <text x="233" y="158" fill="#8BA4C0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">quality pass rate</text>
 
   <!-- Stage 3: BRONZE QUEUE -->
-  <rect x="406" y="74" width="166" height="100" rx="11" fill="#071226" stroke="#F0C46C" stroke-width="1.8" />
+  <rect x="406" y="74" width="166" height="100" rx="11" fill="#071226" stroke="#1E4B80" stroke-width="1.8" />
   <text x="422" y="96" fill="#CD7F32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">03 · BRONZE QUEUE</text>
-  <text x="422" y="136" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="800">1</text>
+  <text x="422" y="136" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="800">0</text>
   <text x="422" y="158" fill="#8BA4C0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">awaiting Airflow DAG</text>
 
   <!-- Stage 4: SILVER SPARK -->
   <rect x="595" y="74" width="166" height="100" rx="11" fill="#071226" stroke="#56CCFF" stroke-width="1.8" />
   <text x="611" y="96" fill="#C0C8D4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">04 · SILVER SPARK</text>
-  <text x="611" y="136" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="800">11</text>
+  <text x="611" y="136" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="800">12</text>
   <text x="611" y="158" fill="#8BA4C0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">cleaned &amp; typed rows</text>
 
   <!-- Stage 5: GOLD SERVE -->
   <rect x="784" y="74" width="150" height="100" rx="11" fill="#241C0E" stroke="#C9A35A" stroke-width="1.8" />
   <text x="798" y="96" fill="#F0C46C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">05 · GOLD OHLCV</text>
-  <text x="798" y="136" fill="#F0C46C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="800">11</text>
+  <text x="798" y="136" fill="#F0C46C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="800">12</text>
   <text x="798" y="158" fill="#C9A35A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">analytics-ready</text>
 
   <!-- NiFi Quarantine Pill -->
@@ -88,5 +88,5 @@
   <rect x="28" y="242" width="906" height="44" rx="9" fill="#050D1E" stroke="#163A66" stroke-width="1.4" />
   <rect x="40" y="254" width="76" height="20" rx="5" fill="#0B1B30" stroke="#56CCFF" stroke-width="1.2" />
   <text x="78" y="268" text-anchor="middle" fill="#56CCFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">OK</text>
-  <text x="128" y="269" fill="#E6F4FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">@MostafaMattar1945: Airflow DAG #3 promoted 4 Silver rows -&gt; Gold OHLCV</text>
+  <text x="128" y="269" fill="#E6F4FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">@MostafaMattar1945: Airflow DAG #4 promoted 1 row(s) -&gt; Gold OHLCV</text>
 </svg>
