@@ -1,16 +1,28 @@
-<svg width="960" height="310" viewBox="0 0 960 310" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interactive Live Data Pipeline Dashboard">
+<svg width="960" height="340" viewBox="0 0 960 340" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interactive Live Data Pipeline Dashboard">
   <defs>
-    <linearGradient id="pbg" x1="0" y1="0" x2="960" y2="310" gradientUnits="userSpaceOnUse">
+    <linearGradient id="pbg" x1="0" y1="0" x2="960" y2="340" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#01041B" />
       <stop offset="100%" stop-color="#0B1B30" />
     </linearGradient>
-    <linearGradient id="track" x1="60" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="track" x1="105" y1="0" x2="855" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#2596FF" />
       <stop offset="55%" stop-color="#56CCFF" />
-      <stop offset="100%" stop-color="#C9A35A" />
+      <stop offset="100%" stop-color="#F0C46C" />
+    </linearGradient>
+    <linearGradient id="bronzeFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3A2511" />
+      <stop offset="100%" stop-color="#1A1109" />
+    </linearGradient>
+    <linearGradient id="goldFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B2D12" />
+      <stop offset="100%" stop-color="#1B1508" />
     </linearGradient>
     <filter id="gBlue" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="3.5" result="b" />
+      <feGaussianBlur stdDeviation="4" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+    <filter id="gGold" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b" />
       <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
     </filter>
     <pattern id="pgrid" width="24" height="24" patternUnits="userSpaceOnUse">
@@ -19,14 +31,16 @@
     <style>
       .stream { stroke-dasharray: 8 6; animation: moveDash 1.2s linear infinite; }
       .pulse { animation: pAnim 1.8s ease-in-out infinite; }
+      .spin-slow { transform-origin: 668px 108px; animation: spinAnim 14s linear infinite; }
       @keyframes moveDash { to { stroke-dashoffset: -28; } }
       @keyframes pAnim { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @keyframes spinAnim { to { transform: rotate(360deg); } }
     </style>
   </defs>
 
   <!-- Container -->
-  <rect x="1" y="1" width="958" height="308" rx="16" fill="url(#pbg)" stroke="#163A66" stroke-width="2" />
-  <rect x="2" y="2" width="956" height="306" rx="15" fill="url(#pgrid)" />
+  <rect x="1" y="1" width="958" height="338" rx="16" fill="url(#pbg)" stroke="#163A66" stroke-width="2" />
+  <rect x="2" y="2" width="956" height="336" rx="15" fill="url(#pgrid)" />
 
   <!-- Top Bar -->
   <circle cx="30" cy="28" r="5" fill="#56CCFF" class="pulse" filter="url(#gBlue)" />
@@ -34,59 +48,84 @@
   <rect x="742" y="15" width="196" height="26" rx="6" fill="#071226" stroke="#163A66" stroke-width="1.2" />
   <text x="840" y="32" text-anchor="middle" fill="#56CCFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">AIRFLOW DAG RUNS: 5</text>
 
-  <!-- Animated Main Flow Track -->
-  <line x1="115" y1="128" x2="845" y2="128" stroke="url(#track)" stroke-width="3" class="stream" />
-  <!-- Quarantine Branch from NiFi down -->
-  <path d="M 300 172 L 300 206 L 340 206" stroke="#FF6B6B" stroke-width="2" stroke-dasharray="5 4" class="stream" />
+  <!-- Animated Main Flow Track connecting all 5 symbols -->
+  <line x1="105" y1="108" x2="855" y2="108" stroke="url(#track)" stroke-width="3" class="stream" />
+  <!-- Quarantine Drop Track from NiFi Funnel Nozzle -->
+  <path d="M 292 146 L 292 238 L 348 238" stroke="#FF6B6B" stroke-width="2" stroke-dasharray="5 4" class="stream" />
 
-  <!-- Flowing Data Packets -->
+  <!-- Flowing Glowing Data Packets -->
   <circle r="4.5" fill="#56CCFF" filter="url(#gBlue)">
-    <animateMotion dur="3.2s" repeatCount="indefinite" path="M 115,128 L 845,128" />
+    <animateMotion dur="3.4s" repeatCount="indefinite" path="M 105,108 L 855,108" />
   </circle>
-  <circle r="4" fill="#F0C46C">
-    <animateMotion dur="3.2s" begin="1.6s" repeatCount="indefinite" path="M 115,128 L 845,128" />
+  <circle r="4" fill="#F0C46C" filter="url(#gGold)">
+    <animateMotion dur="3.4s" begin="1.7s" repeatCount="indefinite" path="M 105,108 L 855,108" />
   </circle>
   <circle r="3.5" fill="#FF6B6B">
-    <animateMotion dur="2.6s" repeatCount="indefinite" path="M 300,172 L 300,206 L 340,206" />
+    <animateMotion dur="2.5s" repeatCount="indefinite" path="M 292,146 L 292,238 L 348,238" />
   </circle>
 
-  <!-- Stage 1: KAFKA INGEST -->
-  <rect x="28" y="74" width="166" height="100" rx="11" fill="#071226" stroke="#2596FF" stroke-width="1.8" />
-  <text x="44" y="96" fill="#56CCFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">01 · KAFKA INGEST</text>
-  <text x="44" y="136" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="800">15</text>
-  <text x="44" y="158" fill="#8BA4C0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">total events pushed</text>
+  <!-- 01 · KAFKA SYMBOL (Node Cluster Circle) -->
+  <circle cx="105" cy="108" r="38" fill="#071226" stroke="#2596FF" stroke-width="2" />
+  <line x1="105" y1="108" x2="105" y2="85" stroke="#56CCFF" stroke-width="2.2" />
+  <line x1="105" y1="108" x2="124" y2="119" stroke="#56CCFF" stroke-width="2.2" />
+  <line x1="105" y1="108" x2="86" y2="119" stroke="#56CCFF" stroke-width="2.2" />
+  <circle cx="105" cy="108" r="7.5" fill="#2596FF" stroke="#FFFFFF" stroke-width="1.8" />
+  <circle cx="105" cy="84" r="5" fill="#071226" stroke="#56CCFF" stroke-width="2" />
+  <circle cx="125" cy="120" r="5" fill="#071226" stroke="#56CCFF" stroke-width="2" />
+  <circle cx="85" cy="120" r="5" fill="#071226" stroke="#56CCFF" stroke-width="2" />
+  <text x="105" y="168" text-anchor="middle" fill="#56CCFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">KAFKA INGEST</text>
+  <text x="105" y="196" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="800">15</text>
+  <text x="105" y="213" text-anchor="middle" fill="#7D98B6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">events pushed</text>
 
-  <!-- Stage 2: NIFI QUALITY GATE -->
-  <rect x="217" y="74" width="166" height="100" rx="11" fill="#071226" stroke="#2596FF" stroke-width="1.8" />
-  <text x="233" y="96" fill="#56CCFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">02 · NIFI FILTER</text>
-  <text x="233" y="136" fill="#56CCFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="800">80.0%</text>
-  <text x="233" y="158" fill="#8BA4C0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">quality pass rate</text>
+  <!-- 02 · NIFI FILTER SYMBOL (Quality Gate Funnel) -->
+  <circle cx="292" cy="108" r="38" fill="#071226" stroke="#2596FF" stroke-width="2" />
+  <path d="M 270 89 H 314 L 298 111 V 131 L 286 125 V 111 Z" fill="#0B1B30" stroke="#56CCFF" stroke-width="2.2" stroke-linejoin="round" />
+  <line x1="278" y1="96" x2="306" y2="96" stroke="#2596FF" stroke-width="1.6" />
+  <text x="292" y="168" text-anchor="middle" fill="#56CCFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">NIFI FILTER</text>
+  <text x="292" y="196" text-anchor="middle" fill="#56CCFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="800">80.0%</text>
+  <text x="292" y="213" text-anchor="middle" fill="#7D98B6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">pass rate</text>
 
-  <!-- Stage 3: BRONZE QUEUE -->
-  <rect x="406" y="74" width="166" height="100" rx="11" fill="#071226" stroke="#1E4B80" stroke-width="1.8" />
-  <text x="422" y="96" fill="#CD7F32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">03 · BRONZE QUEUE</text>
-  <text x="422" y="136" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="800">0</text>
-  <text x="422" y="158" fill="#8BA4C0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">awaiting Airflow DAG</text>
+  <!-- 03 · BRONZE QUEUE SYMBOL (Data Lake Cylinder) -->
+  <ellipse cx="480" cy="84" rx="28" ry="10" fill="#2A1B0E" stroke="#CD7F32" stroke-width="2" />
+  <path d="M 452 84 V 132 A 28 10 0 0 0 508 132 V 84" fill="url(#bronzeFill)" stroke="#CD7F32" stroke-width="2" />
+  <path d="M 452 100 A 28 10 0 0 0 508 100" fill="none" stroke="#CD7F32" stroke-width="1.5" stroke-opacity="0.7" />
+  <path d="M 452 116 A 28 10 0 0 0 508 116" fill="none" stroke="#CD7F32" stroke-width="1.5" stroke-opacity="0.7" />
+  <ellipse cx="480" cy="84" rx="28" ry="10" fill="#3B2512" stroke="#CD7F32" stroke-width="2" />
+  <text x="480" y="168" text-anchor="middle" fill="#CD7F32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">BRONZE LAKE</text>
+  <text x="480" y="196" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="800">0</text>
+  <text x="480" y="213" text-anchor="middle" fill="#7D98B6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">in DAG queue</text>
 
-  <!-- Stage 4: SILVER SPARK -->
-  <rect x="595" y="74" width="166" height="100" rx="11" fill="#071226" stroke="#56CCFF" stroke-width="1.8" />
-  <text x="611" y="96" fill="#C0C8D4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">04 · SILVER SPARK</text>
-  <text x="611" y="136" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="800">12</text>
-  <text x="611" y="158" fill="#8BA4C0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">cleaned &amp; typed rows</text>
+  <!-- 04 · SILVER SPARK SYMBOL (Glowing 8-Point Starburst) -->
+  <circle cx="668" cy="108" r="38" fill="#071226" stroke="#56CCFF" stroke-width="2" />
+  <g class="spin-slow">
+    <path d="M 668 80 L 674 98 L 692 94 L 678 108 L 692 122 L 674 118 L 668 136 L 662 118 L 644 122 L 658 108 L 644 94 L 662 98 Z" fill="#102B4D" stroke="#56CCFF" stroke-width="2" stroke-linejoin="round" />
+  </g>
+  <circle cx="668" cy="108" r="6" fill="#E6F4FF" filter="url(#gBlue)" />
+  <text x="668" y="168" text-anchor="middle" fill="#C0C8D4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">SILVER SPARK</text>
+  <text x="668" y="196" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="800">12</text>
+  <text x="668" y="213" text-anchor="middle" fill="#7D98B6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">cleaned rows</text>
 
-  <!-- Stage 5: GOLD SERVE -->
-  <rect x="784" y="74" width="150" height="100" rx="11" fill="#241C0E" stroke="#C9A35A" stroke-width="1.8" />
-  <text x="798" y="96" fill="#F0C46C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">05 · GOLD OHLCV</text>
-  <text x="798" y="136" fill="#F0C46C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="800">12</text>
-  <text x="798" y="158" fill="#C9A35A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">analytics-ready</text>
+  <!-- 05 · GOLD OHLCV SYMBOL (Golden Hexagon + Candlestick Bars) -->
+  <polygon points="855,68 891,88 891,128 855,148 819,128 819,88" fill="url(#goldFill)" stroke="#F0C46C" stroke-width="2.2" />
+  <!-- Candlestick bars inside Gold Hexagon -->
+  <line x1="839" y1="95" x2="839" y2="124" stroke="#C9A35A" stroke-width="1.8" />
+  <rect x="835" y="103" width="8" height="14" rx="1.5" fill="#C9A35A" />
+  <line x1="855" y1="88" x2="855" y2="122" stroke="#F0C46C" stroke-width="1.8" />
+  <rect x="851" y="95" width="8" height="18" rx="1.5" fill="#F0C46C" />
+  <line x1="871" y1="84" x2="871" y2="118" stroke="#FFE394" stroke-width="1.8" />
+  <rect x="867" y="90" width="8" height="16" rx="1.5" fill="#FFE394" />
+  <text x="855" y="168" text-anchor="middle" fill="#F0C46C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">GOLD OHLCV</text>
+  <text x="855" y="196" text-anchor="middle" fill="#F0C46C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="800">12</text>
+  <text x="855" y="213" text-anchor="middle" fill="#C9A35A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">served rows</text>
 
-  <!-- NiFi Quarantine Pill -->
-  <rect x="342" y="191" width="290" height="30" rx="7" fill="#271012" stroke="#7A1116" stroke-width="1.4" />
-  <text x="356" y="210" fill="#FF6B6B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">QUARANTINED: 3 bad row(s) (20.0%)</text>
+  <!-- NiFi Quarantine Shield Pill -->
+  <rect x="350" y="223" width="318" height="30" rx="8" fill="#271012" stroke="#7A1116" stroke-width="1.4" />
+  <path d="M 368 231 L 376 234 V 240 C 376 244 372.5 247 368 248.5 C 363.5 247 360 244 360 240 V 234 Z" fill="none" stroke="#FF6B6B" stroke-width="1.6" />
+  <text x="386" y="242" fill="#FF6B6B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">QUARANTINED: 3 bad row(s) (20.0%)</text>
 
   <!-- Live Event Log Strip -->
-  <rect x="28" y="242" width="906" height="44" rx="9" fill="#050D1E" stroke="#163A66" stroke-width="1.4" />
-  <rect x="40" y="254" width="76" height="20" rx="5" fill="#0B1B30" stroke="#56CCFF" stroke-width="1.2" />
-  <text x="78" y="268" text-anchor="middle" fill="#56CCFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">OK</text>
-  <text x="128" y="269" fill="#E6F4FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">@MostafaMattar1945: Airflow DAG #5 verified Gold tables (0 queued)</text>
+  <rect x="28" y="274" width="904" height="44" rx="9" fill="#050D1E" stroke="#163A66" stroke-width="1.4" />
+  <rect x="40" y="286" width="76" height="20" rx="5" fill="#0B1B30" stroke="#56CCFF" stroke-width="1.2" />
+  <text x="78" y="300" text-anchor="middle" fill="#56CCFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">OK</text>
+  <text x="128" y="301" fill="#E6F4FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">@MostafaMattar1945: Airflow DAG #5 verified Gold tables (0 queued)</text>
 </svg>
