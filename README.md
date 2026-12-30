@@ -28,34 +28,29 @@ I'm **Mostafa Mahmoud Mattar** — a **Data Engineer**, **Software Engineer** at
 
 ---
 
-### Play Connect 4 Right Here
+### Trigger My Live Data Pipeline
 
-Drop a piece directly on my profile — clicking a column opens a pre-filled issue, and a **GitHub Actions Python engine** updates this SVG board live in ~15 seconds.
+Click any action below to send a real event into this profile's **Medallion pipeline** — a **GitHub Actions Python engine** processes your click through **Kafka → NiFi Quality Gate → Bronze → Spark Silver → Gold OHLCV** and updates the live SVG dashboard in ~15 seconds.
 
-<!-- CONNECT4:START -->
+<!-- PIPELINE:START -->
 <div align="center">
 
-**Game #1 in progress** · Turn: 🔵 **Blue** — click a column below to drop your piece!
+<img src="./assets/pipeline_live.svg?v=14-3-3" alt="Interactive Live Medallion Data Pipeline" width="100%" />
 
-| [**⬇ 1**](https://github.com/MostafaMattar1945/MostafaMattar1945/issues/new?title=connect4%7Cdrop%7C1&body=Just+click+%27Submit+new+issue%27+without+editing+the+title.+The+README+board+updates+automatically+in+~15+seconds%21) | [**⬇ 2**](https://github.com/MostafaMattar1945/MostafaMattar1945/issues/new?title=connect4%7Cdrop%7C2&body=Just+click+%27Submit+new+issue%27+without+editing+the+title.+The+README+board+updates+automatically+in+~15+seconds%21) | [**⬇ 3**](https://github.com/MostafaMattar1945/MostafaMattar1945/issues/new?title=connect4%7Cdrop%7C3&body=Just+click+%27Submit+new+issue%27+without+editing+the+title.+The+README+board+updates+automatically+in+~15+seconds%21) | [**⬇ 4**](https://github.com/MostafaMattar1945/MostafaMattar1945/issues/new?title=connect4%7Cdrop%7C4&body=Just+click+%27Submit+new+issue%27+without+editing+the+title.+The+README+board+updates+automatically+in+~15+seconds%21) | [**⬇ 5**](https://github.com/MostafaMattar1945/MostafaMattar1945/issues/new?title=connect4%7Cdrop%7C5&body=Just+click+%27Submit+new+issue%27+without+editing+the+title.+The+README+board+updates+automatically+in+~15+seconds%21) | [**⬇ 6**](https://github.com/MostafaMattar1945/MostafaMattar1945/issues/new?title=connect4%7Cdrop%7C6&body=Just+click+%27Submit+new+issue%27+without+editing+the+title.+The+README+board+updates+automatically+in+~15+seconds%21) | [**⬇ 7**](https://github.com/MostafaMattar1945/MostafaMattar1945/issues/new?title=connect4%7Cdrop%7C7&body=Just+click+%27Submit+new+issue%27+without+editing+the+title.+The+README+board+updates+automatically+in+~15+seconds%21) |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-
-<img src="./assets/connect4.svg?v=1-2" alt="Interactive Community Connect 4 Board" width="460" />
-
-[🤖 Let Bot Move](https://github.com/MostafaMattar1945/MostafaMattar1945/issues/new?title=connect4%7Cbot&body=Just+click+%27Submit+new+issue%27+without+editing+the+title.+The+README+board+updates+automatically+in+~15+seconds%21) · [🔄 New Game](https://github.com/MostafaMattar1945/MostafaMattar1945/issues/new?title=connect4%7Creset&body=Just+click+%27Submit+new+issue%27+without+editing+the+title.+The+README+board+updates+automatically+in+~15+seconds%21)
+[**⚡ Ingest Live Tick**](https://github.com/MostafaMattar1945/MostafaMattar1945/issues/new?title=pipeline%7Ctick&body=Just+click+%27Submit+new+issue%27+without+editing+the+title.+The+GitHub+Action+will+execute+the+pipeline+step+and+update+the+live+dashboard+in+~15+seconds%21) &nbsp;|&nbsp; [**🧪 Inject Bad Record**](https://github.com/MostafaMattar1945/MostafaMattar1945/issues/new?title=pipeline%7Cbad&body=Just+click+%27Submit+new+issue%27+without+editing+the+title.+The+GitHub+Action+will+execute+the+pipeline+step+and+update+the+live+dashboard+in+~15+seconds%21) &nbsp;|&nbsp; [**⚙️ Run Airflow DAG**](https://github.com/MostafaMattar1945/MostafaMattar1945/issues/new?title=pipeline%7Crun_dag&body=Just+click+%27Submit+new+issue%27+without+editing+the+title.+The+GitHub+Action+will+execute+the+pipeline+step+and+update+the+live+dashboard+in+~15+seconds%21) &nbsp;|&nbsp; [**✨ Sign Pipeline Log**](https://github.com/MostafaMattar1945/MostafaMattar1945/issues/new?title=pipeline%7Cping&body=Just+click+%27Submit+new+issue%27+without+editing+the+title.+The+GitHub+Action+will+execute+the+pipeline+step+and+update+the+live+dashboard+in+~15+seconds%21)
 
 </div>
 
 <details>
-<summary><strong>Recent Moves & Leaderboard</strong></summary>
+<summary><strong>Live Pipeline Audit Log & Top Triggers</strong></summary>
 
-**Latest moves:**
-- 🟡 **@MostafaMattar1945** dropped in column **1**
-- 🔵 **@MostafaMattar1945** dropped in column **4**
+- ⚡ `[QUEUED]` **@MostafaMattar1945** — Ingested BTCUSDT @ $94,218.50 -> Bronze queue *(2026-12-30 15:56 UTC)*
+- ⚙️ `[OK]` **@MostafaMattar1945** — Airflow DAG #3 promoted 4 Silver rows -> Gold OHLCV *(2026-12-30 15:55 UTC)*
+- 🛡️ `[DROPPED]` **@MostafaMattar1945** — NiFi quarantined malformed event (price: -42.00) *(2026-12-30 15:54 UTC)*
 
-**Top Winners:** *Be the first to win a game and claim #1!*
+**Top Pipeline Contributors:** **@MostafaMattar1945** (3)
 </details>
-<!-- CONNECT4:END -->
+<!-- PIPELINE:END -->
 
 ---
 
