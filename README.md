@@ -35,7 +35,7 @@ Click any action below to send a real event into this profile's **Medallion pipe
 <!-- PIPELINE:START -->
 <div align="center">
 
-<img src="./assets/pipeline_live.svg?v=15-4-7" alt="Interactive Live Medallion Data Pipeline" width="100%" />
+<img src="./assets/pipeline_live.svg?v=15-5-8" alt="Interactive Live Medallion Data Pipeline" width="100%" />
 
 [**⚡ Ingest Live Tick**](https://github.com/MostafaMattar1945/MostafaMattar1945/issues/new?title=pipeline%7Ctick&body=Just+click+%27Submit+new+issue%27+without+editing+the+title.+The+GitHub+Action+will+execute+the+pipeline+step+and+update+the+live+dashboard+in+~15+seconds%21) &nbsp;|&nbsp; [**🧪 Inject Bad Record**](https://github.com/MostafaMattar1945/MostafaMattar1945/issues/new?title=pipeline%7Cbad&body=Just+click+%27Submit+new+issue%27+without+editing+the+title.+The+GitHub+Action+will+execute+the+pipeline+step+and+update+the+live+dashboard+in+~15+seconds%21) &nbsp;|&nbsp; [**⚙️ Run Airflow DAG**](https://github.com/MostafaMattar1945/MostafaMattar1945/issues/new?title=pipeline%7Crun_dag&body=Just+click+%27Submit+new+issue%27+without+editing+the+title.+The+GitHub+Action+will+execute+the+pipeline+step+and+update+the+live+dashboard+in+~15+seconds%21) &nbsp;|&nbsp; [**✨ Sign Pipeline Log**](https://github.com/MostafaMattar1945/MostafaMattar1945/issues/new?title=pipeline%7Cping&body=Just+click+%27Submit+new+issue%27+without+editing+the+title.+The+GitHub+Action+will+execute+the+pipeline+step+and+update+the+live+dashboard+in+~15+seconds%21)
 
@@ -44,14 +44,14 @@ Click any action below to send a real event into this profile's **Medallion pipe
 <details>
 <summary><strong>Live Pipeline Audit Log & Top Triggers</strong></summary>
 
+- ⚙️ `[OK]` **@MostafaMattar1945** — Airflow DAG #5 verified Gold tables (0 queued) *(2026-12-30 14:03 UTC)*
 - ✨ `[SIGNED]` **@MostafaMattar1945** — @MostafaMattar1945 signed the live pipeline audit log *(2026-12-30 14:02 UTC)*
 - 🛡️ `[DROPPED]` **@MostafaMattar1945** — NiFi quarantined bad event (price: null) *(2026-12-30 14:01 UTC)*
 - ✨ `[SIGNED]` **@MostafaMattar1945** — @MostafaMattar1945 signed the live pipeline audit log *(2026-12-30 14:00 UTC)*
 - ⚙️ `[OK]` **@MostafaMattar1945** — Airflow DAG #4 promoted 1 row(s) -> Gold OHLCV *(2026-12-30 13:59 UTC)*
 - ⚡ `[QUEUED]` **@MostafaMattar1945** — Ingested BTCUSDT @ $94,218.50 -> Bronze queue *(2026-12-30 15:56 UTC)*
-- ⚙️ `[OK]` **@MostafaMattar1945** — Airflow DAG #3 promoted 4 Silver rows -> Gold OHLCV *(2026-12-30 15:55 UTC)*
 
-**Top Pipeline Contributors:** **@MostafaMattar1945** (7)
+**Top Pipeline Contributors:** **@MostafaMattar1945** (8)
 </details>
 <!-- PIPELINE:END -->
 

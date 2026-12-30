@@ -4,15 +4,22 @@
   "bronze_queue": 0,
   "silver_cleaned": 12,
   "gold_served": 12,
-  "dag_runs": 4,
+  "dag_runs": 5,
   "last_event": {
     "user": "MostafaMattar1945",
-    "action": "ping",
-    "summary": "@MostafaMattar1945 signed the live pipeline audit log",
-    "status": "SIGNED",
-    "timestamp": "2026-12-30 14:02 UTC"
+    "action": "run_dag",
+    "summary": "Airflow DAG #5 verified Gold tables (0 queued)",
+    "status": "OK",
+    "timestamp": "2026-12-30 14:03 UTC"
   },
   "audit_log": [
+    {
+      "user": "MostafaMattar1945",
+      "action": "run_dag",
+      "summary": "Airflow DAG #5 verified Gold tables (0 queued)",
+      "status": "OK",
+      "timestamp": "2026-12-30 14:03 UTC"
+    },
     {
       "user": "MostafaMattar1945",
       "action": "ping",
@@ -64,6 +71,6 @@
     }
   ],
   "contributors": {
-    "MostafaMattar1945": 7
+    "MostafaMattar1945": 8
   }
 }
