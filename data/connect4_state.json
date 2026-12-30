@@ -1,0 +1,77 @@
+{
+  "game_number": 1,
+  "board": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ]
+  ],
+  "turn": 2,
+  "winner": 0,
+  "winning_cells": [],
+  "is_draw": false,
+  "last_move": {
+    "row": 5,
+    "col": 3,
+    "player": 1,
+    "user": "MostafaMattar1945"
+  },
+  "moves": [
+    {
+      "col": 4,
+      "player": 1,
+      "user": "MostafaMattar1945"
+    }
+  ],
+  "leaderboard": {}
+}
