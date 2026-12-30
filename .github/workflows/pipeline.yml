@@ -1,0 +1,56 @@
+name: Interactive Data Pipeline
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: interactive-pipeline
+  cancel-in-progress: false
+
+jobs:
+  run-pipeline:
+    if: startsWith(github.event.issue.title, 'pipeline|')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Execute pipeline step
+        id: pipe
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+        run: |
+          MSG=$(python3 scripts/pipeline_sim.py)
+          echo "message=$MSG" >> "$GITHUB_OUTPUT"
+
+      - name: Commit updated dashboard and README
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/pipeline_live.svg data/pipeline_state.json README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Pipeline: ${{ github.event.issue.user.login }} (${{ github.event.issue.title }})"
+            git push
+          fi
+
+      - name: Reply and close issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          PIPE_MSG: ${{ steps.pipe.outputs.message }}
+        run: |
+          gh issue comment "$ISSUE_NUMBER" --body "$PIPE_MSG
+
+          [Back to Mostafa's profile](https://github.com/MostafaMattar1945)"
+          gh issue close "$ISSUE_NUMBER"
