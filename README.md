@@ -35,12 +35,12 @@ Drop a piece directly on my profile — clicking a column opens a pre-filled iss
 <!-- CONNECT4:START -->
 <div align="center">
 
-**Game #1 in progress** · Turn: 🟡 **Gold** — click a column below to drop your piece!
+**Game #1 in progress** · Turn: 🔵 **Blue** — click a column below to drop your piece!
 
 | [**⬇ 1**](https://github.com/MostafaMattar1945/MostafaMattar1945/issues/new?title=connect4%7Cdrop%7C1&body=Just+click+%27Submit+new+issue%27+without+editing+the+title.+The+README+board+updates+automatically+in+~15+seconds%21) | [**⬇ 2**](https://github.com/MostafaMattar1945/MostafaMattar1945/issues/new?title=connect4%7Cdrop%7C2&body=Just+click+%27Submit+new+issue%27+without+editing+the+title.+The+README+board+updates+automatically+in+~15+seconds%21) | [**⬇ 3**](https://github.com/MostafaMattar1945/MostafaMattar1945/issues/new?title=connect4%7Cdrop%7C3&body=Just+click+%27Submit+new+issue%27+without+editing+the+title.+The+README+board+updates+automatically+in+~15+seconds%21) | [**⬇ 4**](https://github.com/MostafaMattar1945/MostafaMattar1945/issues/new?title=connect4%7Cdrop%7C4&body=Just+click+%27Submit+new+issue%27+without+editing+the+title.+The+README+board+updates+automatically+in+~15+seconds%21) | [**⬇ 5**](https://github.com/MostafaMattar1945/MostafaMattar1945/issues/new?title=connect4%7Cdrop%7C5&body=Just+click+%27Submit+new+issue%27+without+editing+the+title.+The+README+board+updates+automatically+in+~15+seconds%21) | [**⬇ 6**](https://github.com/MostafaMattar1945/MostafaMattar1945/issues/new?title=connect4%7Cdrop%7C6&body=Just+click+%27Submit+new+issue%27+without+editing+the+title.+The+README+board+updates+automatically+in+~15+seconds%21) | [**⬇ 7**](https://github.com/MostafaMattar1945/MostafaMattar1945/issues/new?title=connect4%7Cdrop%7C7&body=Just+click+%27Submit+new+issue%27+without+editing+the+title.+The+README+board+updates+automatically+in+~15+seconds%21) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 
-<img src="./assets/connect4.svg?v=1-1" alt="Interactive Community Connect 4 Board" width="460" />
+<img src="./assets/connect4.svg?v=1-2" alt="Interactive Community Connect 4 Board" width="460" />
 
 [🤖 Let Bot Move](https://github.com/MostafaMattar1945/MostafaMattar1945/issues/new?title=connect4%7Cbot&body=Just+click+%27Submit+new+issue%27+without+editing+the+title.+The+README+board+updates+automatically+in+~15+seconds%21) · [🔄 New Game](https://github.com/MostafaMattar1945/MostafaMattar1945/issues/new?title=connect4%7Creset&body=Just+click+%27Submit+new+issue%27+without+editing+the+title.+The+README+board+updates+automatically+in+~15+seconds%21)
 
@@ -50,6 +50,7 @@ Drop a piece directly on my profile — clicking a column opens a pre-filled iss
 <summary><strong>Recent Moves & Leaderboard</strong></summary>
 
 **Latest moves:**
+- 🟡 **@MostafaMattar1945** dropped in column **1**
 - 🔵 **@MostafaMattar1945** dropped in column **4**
 
 **Top Winners:** *Be the first to win a game and claim #1!*
